@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="#dreddzapret">DreddZapret</a> <sup>new</sup> ·
   <a href="#ipa-pilotdredd">IPA PILOTDREDD</a> ·
   <a href="#dredd-cleaner">Dredd Cleaner</a> ·
   <a href="#dredd-menu">Dredd Menu</a> ·
@@ -16,6 +17,28 @@
   <a href="#стек">Стек</a> ·
   <a href="#контакты">Контакты</a>
 </p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## DreddZapret
+
+<sub>WINDOWS 10/11 · C# · .NET 10 · WPF · PORTABLE · MIT · NEW</sub>
+
+Discord и YouTube без танцев с бубном. Оболочка для [zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube): одной кнопкой перебирает все стратегии и оставляет ту, где у вас лучше всего работают Discord и YouTube. Служба с автозапуском, сторож связи, диагностика конфликтов (VPN, GoodbyeDPI, Adguard) и обновление движка в один клик.
+
+<sub>One-click GUI for zapret-discord-youtube: auto-picks the best strategy for your ISP, runs as a Windows service, watches the connection and diagnoses conflicts.</sub>
+
+<a href="https://github.com/PiloTDredd/DreddZapret"><img src="https://raw.githubusercontent.com/PiloTDredd/DreddZapret/main/docs/social-preview.png" width="100%" alt="DreddZapret — главное окно"></a>
+
+<p>
+<a href="https://github.com/PiloTDredd/DreddZapret/releases/latest"><img src="https://img.shields.io/github/v/release/PiloTDredd/DreddZapret?style=flat-square&label=version&color=7c3aed" alt="version"></a>
+<a href="https://github.com/PiloTDredd/DreddZapret/releases"><img src="https://img.shields.io/github/downloads/PiloTDredd/DreddZapret/total?style=flat-square&label=downloads&color=16a34a" alt="downloads"></a>
+<a href="https://www.virustotal.com/gui/file/d6883370ee0e955a53e76c3247ce83feea8061d5c7d1c3960a6ceaf52654a5c9"><img src="https://img.shields.io/badge/VirusTotal-0%20detections-2f81f7?style=flat-square" alt="VirusTotal"></a>
+</p>
+
+**[Скачать](https://github.com/PiloTDredd/DreddZapret/releases/latest/download/DreddZapret.exe)** · [Исходный код](https://github.com/PiloTDredd/DreddZapret) · [Сообщить о проблеме](https://github.com/PiloTDredd/DreddZapret/issues/new/choose)
+
+<sub>Движок — <a href="https://github.com/Flowseal/zapret-discord-youtube">Flowseal/zapret-discord-youtube</a> и <a href="https://github.com/bol-van/zapret">bol-van/zapret</a>. Программа не форк: скачивает официальный релиз и работает поверх него.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -74,9 +97,10 @@
 
 | Направление | Технологии |
 |---|---|
-| Desktop | C# · .NET 8 · WPF · [WPF‑UI](https://github.com/lepoco/wpfui) |
+| Desktop | C# · .NET 8 / .NET 10 · WPF · [WPF‑UI](https://github.com/lepoco/wpfui) |
 | Автоматизация | PowerShell 5.1 · Bash |
 | iOS‑инструменты | ipatool‑cpp · libimobiledevice |
+| Сети | zapret / winws · WinDivert · службы Windows |
 | Серверы | Linux · Python 3 · systemd · Telegram Bot API |
 | CI / релизы | GitHub Actions · GitHub Releases |
 

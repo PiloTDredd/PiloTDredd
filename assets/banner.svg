@@ -57,7 +57,7 @@
     <text x="84" y="126" fill="#5cc8ff" font-size="20" font-weight="600" letter-spacing="7">INDEPENDENT SOFTWARE STUDIO</text>
     <text x="80" y="222" fill="#f0f4fa" font-size="96" font-weight="700" letter-spacing="4">PILOTDREDD</text>
     <rect x="84" y="250" width="112" height="4" rx="2" fill="url(#accent)"/>
-    <text x="84" y="300" fill="#9aa7b8" font-size="27" font-weight="400" letter-spacing="0.5">Windows apps · iOS tooling · Linux automation</text>
+    <text x="84" y="300" fill="#9aa7b8" font-size="27" font-weight="400" letter-spacing="0.5">Windows apps · network tools · iOS tooling · Linux</text>
   </g>
 
   <rect x="0.5" y="0.5" width="1279" height="379" rx="14" fill="none" stroke="#30363d" stroke-opacity="0.9"/>
